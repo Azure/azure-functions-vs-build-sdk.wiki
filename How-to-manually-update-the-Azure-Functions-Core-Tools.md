@@ -6,7 +6,7 @@ The following steps describe how you can manually update the Azure Functions Cor
 [[https://github.com/fabiocav/azure-functions-custom-tool-config/blob/master/screenshots/project_properties.png|alt=properties]]
     - **Launch:** Executable
     - **Executable:** `dotnet.exe`
-    - **Application arguments:** `%userprofile%\AppData\Roaming\npm\node_modules\azure-functions-core-tools\bin\func.dll host start`
+    - **Application arguments:** `%userprofile%\AppData\Roaming\npm\node_modules\azure-functions-core-tools\bin\func.dll host start` (**NOTE:** this path may differ if you're using NVM. You can open a command prompt and type `where func` to find the exact path)
 
 You can also copy the following `launchSettings.json` file or add the `FunctionsCLI` profile to your existing one:
 https://github.com/fabiocav/azure-functions-custom-tool-config/blob/ae3325aa2044607fe50c919c91293b74b26900a1/launchSettings.json
